@@ -163,6 +163,7 @@ PRODUCT_PACKAGES += \
     liboemcrypto \
     libops \
     libpdmapper \
+    libpdnotifier \
     libperipheral_client \
     libqcc_file_agent \
     libqcmaputils \
