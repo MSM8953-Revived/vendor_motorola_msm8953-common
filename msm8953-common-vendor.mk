@@ -321,7 +321,6 @@ PRODUCT_PACKAGES += \
     pm-service \
     qrtr-ns \
     qti \
-    sensors.qti \
     tftp_server \
     thermal-engine \
     time_daemon \

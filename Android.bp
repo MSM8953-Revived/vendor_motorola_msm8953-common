@@ -7535,37 +7535,6 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 cc_prebuilt_binary {
-    name: "sensors.qti",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/sensors.qti",
-            ],
-            shared_libs: [
-                "libdiag",
-                "liblog",
-                "libcutils",
-                "libqmi_common_so",
-                "libqmi_cci",
-                "libqmi_encdec",
-                "libqmi_csi",
-                "libsensor1",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-cc_prebuilt_binary {
     name: "tftp_server",
     owner: "motorola",
     target: {
